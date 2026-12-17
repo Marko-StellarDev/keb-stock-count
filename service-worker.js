@@ -1,6 +1,6 @@
 /* KEB Stock Count — offline app shell.
    Bump CACHE (v1 -> v2 ...) whenever you update index.html so devices refresh. */
-const CACHE = 'keb-stock-v1';
+const CACHE = 'keb-stock-v2';
 const ASSETS = [
   './', './index.html', './manifest.json', './xlsx.full.min.js',
   './icon-192.png', './icon-512.png', './icon-512-maskable.png', './apple-touch-icon.png'
